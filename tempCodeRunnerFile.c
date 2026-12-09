@@ -1,0 +1,1 @@
+fgets(name, sizeof(name), stdin)
